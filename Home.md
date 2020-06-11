@@ -7,7 +7,7 @@ Real demo and more information can be found on the following links (use right mo
 - [List of files of FMTree application and data](https://www.radevs.net/chradev/fmtree/files.php)
 - [A post with some details on Blogspot](https://chradev.blogspot.com/2020/06/family-multi-tree-fmtree-project-is-on.html)
 
-FMTree is written on Javascript and HTML 5 using Data-Driven Documents (d3.js) library, OpenLayers dynamic maps framework, OpenStreetMap foundation and contributors work, modified d3.js timeline chart of Genscape, Inc. and many other libraries and demos. It works well with Google Chrome 14+ and Mozilla Firefox 7+. Data can be in CSV or JSON format. They can be loaded directly in the browser from a local file or from Internet. Internet access is required for downloading the software dependencies only.
+FMTree is written on Javascript and HTML 5 using Data-Driven Documents (d3.js) library, OpenLayers dynamic maps framework, OpenStreetMap foundation and contributors work, modified d3.js timeline chart of Genscape, Inc. and many other libraries and demos. It works well with Google Chrome 14+ and Mozilla Firefox 7+ on a desktop computer with height resolution display capable to show volume graphics generated for complex multi-trees. Data can be in CSV or JSON format. They can be loaded directly in the browser from a local file or from Internet. Internet access is required for downloading the software dependencies only.
 
 Taking into account the privacy of the personal data they can be stored locally or on secured Internet places. For the most paranoid users all the work can be done completely off-line.
 
