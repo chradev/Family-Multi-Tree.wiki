@@ -16,4 +16,19 @@ Information for people and families like name, dates and photo is converted to w
 Zoom and pan control by mouse is available for all three charts. All other parameters like timeline category names, date descriptors, photo size, text font, horizontal and vertical placement is controlled by the data file only. There are no settings required by the user from application point of view.
 
 There are self-explained menu and help in English about how to use application and how to prepare data. Displayed tree chart can be exported in high resolution image in PNG and SVG formats. Following snapshot can give real feeling for the main features of FMTree application:
-![Alt text](images/FMTreePublicAppl.jpg?raw=true "FMTree application snapshot")
+
+![FMTree application snapshot](https://user-images.githubusercontent.com/11261306/84448369-28809580-ac53-11ea-831e-6d36fcf85eda.jpg)
+
+For user comfort a file with public data for the family trees of Bulgarian hero Vasil Levski was created. This data set has a hierarchy depth of 19 (+ 2 invisible) and total of 202 nodes: 42 invisible, 55 men, 57 women, 38 families, 0 co-habitations, 7 boys, 3 girls. Its export as PNG file looks as follow:
+
+![FMTree application export](https://user-images.githubusercontent.com/11261306/84448424-56fe7080-ac53-11ea-8b9f-5fa9c7839269.png)
+
+Above picture is taken as PNG export of the chart and has 16384x9711x24bpp resolution, file size of 15.6MB and it takes 455.2MB in memory. It is appropriate to be printed on 694x411 mm (A2 paper size is 592x420 mm) paper size at 600dpi or on 4x bigger paper (1388x822 mm – A0 paper size is 1188x840 mm) at 300dpi. In such a case a normal node circle with photo (specified with 40px radius) has 240px diameter and will be printed with 10.16 and 20.32 mm size respectively. Printing with roll printers is also possible on a paper with width up to 914 mm (36 in). Better quality can be achieved by printing from SVG exported file but the circle sizes and the photo quality have to be appropriate.
+
+All described staff is free for usage with no restrictions. If one is happy using it he or she can:
+- share experience and modifications
+- drop a word to thank the author
+- make somebody else happy
+
+
+
