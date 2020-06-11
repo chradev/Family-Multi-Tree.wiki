@@ -1,5 +1,5 @@
 # Family Multi-Tree (FMTree)
-A simple but powerful web application for viewing and exporting as graphics of Family Multi-Trees described in data files.
+A simple but powerful web application for viewing, exploring and exporting as graphics of Family Multi-Trees described in data files.
 
 Real demo and more information can be found on the following links (use right mouse click to open in a new tab):
 - [Github repository with free to use application code and public data](https://github.com/chradev/Family-Multi-Tree)
