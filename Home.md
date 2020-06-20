@@ -27,7 +27,7 @@ Above picture is taken as PNG export of the chart and has 16384x9711x24bpp resol
 
 The next version development will include bigger data and multi-tree view control like: data privacy, horizontal/vertical views, stacked the same level nodes and their layout positioning. The following image shows snapshot of FMTree application with vertical multi-tree and stacked the same level nodes:
 
-![Alt text](images/FMTreePublicAppl-vert.png?raw=true "Snapshot of FMTree application with vertical stacked multi-tree")
+![Snapshot of FMTree application with vertical stacked multi-tree](https://raw.githubusercontent.com/chradev/Family-Multi-Tree/master/images/FMTreePublicAppl-vert.png)
 
 All described staff is free for usage with no restrictions. If one is happy using it he or she can:
 - share experience and modifications
