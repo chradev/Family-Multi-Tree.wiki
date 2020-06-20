@@ -25,7 +25,7 @@ For user comfort a file with public data for the family trees of Bulgarian hero 
 
 Above picture is taken as PNG export of the chart and has 16384x9711x24bpp resolution, file size of 15.6MB and it takes 455.2MB in memory. It is appropriate to be printed on 694x411 mm (A2 paper size is 592x420 mm) paper size at 600dpi or on 4x bigger paper (1388x822 mm – A0 paper size is 1188x840 mm) at 300dpi. In such a case a normal node circle with photo (specified with 40px radius) has 240px diameter and will be printed with 10.16 and 20.32 mm size respectively. Printing with roll printers is also possible on a paper with width up to 914 mm (36 in). Better quality can be achieved by printing from SVG exported file but the circle sizes and the photo quality have to be appropriate.
 
-The next version development will include bigger data and multi-tree view control like: data privacy, horizontal/vertical views, stacked the same level nodes and their layout positioning. The following image shows snapshot of FMTree application with vertical multi-tree and stacked the same level nodes:
+The next version development will include bigger data and multi-tree view control like: data privacy, horizontal/vertical views, justified/stacked the same level nodes and their layout positioning. The following image shows snapshot of FMTree application with vertical multi-tree and stacked the same level nodes:
 
 ![Snapshot of FMTree application with vertical stacked multi-tree](https://raw.githubusercontent.com/chradev/Family-Multi-Tree/master/images/FMTreePublicAppl-vert.png)
 
