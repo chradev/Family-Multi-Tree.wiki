@@ -3,8 +3,7 @@ FMTree is a simple but powerful web application for viewing, exploring and expor
 
 Real demo and more information can be found on the following links (use right mouse click to open in a new tab):
 - [Github repository with free to use application code and public data](https://github.com/chradev/Family-Multi-Tree)
-- [FMTree application with loading public data](https://www.radevs.net/chradev/fmtree/index.html?data=FMTreePublicData.json)
-- [List of files of FMTree application and data](https://www.radevs.net/chradev/fmtree/files.php)
+- [FMTree application with loading public data](https://chradev.github.io/Family-Multi-Tree/?data=FMTreePublicData.json)
 - [A post with some details on Blogspot](https://chradev.blogspot.com/2020/06/family-multi-tree-fmtree-project-is-on.html)
 
 FMTree is written on Javascript and HTML 5 using Data-Driven Documents (d3.js) library, OpenLayers dynamic maps framework, OpenStreetMap foundation and contributors work, modified d3.js timeline chart of Genscape, Inc. and many other libraries and demos. It works well with Google Chrome 14+ and Mozilla Firefox 7+ on a desktop computer with height resolution display capable to show volume graphics generated for complex multi-trees. Data can be in CSV or JSON format. They can be loaded directly in the browser from a local file or from Internet. Internet access is required for downloading the software dependencies only.
