@@ -3,7 +3,7 @@ FMTree is a simple but powerful web application for viewing, exploring and expor
 
 Real demo and more information can be found on the following links (use right mouse click to open in a new tab):
 - [Github repository with free to use application code and public data](https://github.com/chradev/Family-Multi-Tree)
-- [FMTree application with loading public data with horizontal layout](https://chradev.github.io/Family-Multi-Tree/?data=FMTreePublicData.json)
+- [FMTree application with loading public data with horizontal layout](https://chradev.github.io/Family-Multi-Tree/?data=FMTreePublicData-h.json)
 - [FMTree application with loading public data with vertical layout](https://chradev.github.io/Family-Multi-Tree/?data=FMTreePublicData-v.json)
 - [A post with some details on Blogspot](https://chradev.blogspot.com/2020/06/family-multi-tree-fmtree-project-is-on.html)
 
